@@ -1,0 +1,25 @@
+# Competition data and large model artifacts
+data/
+checkpoints/
+checkpoint/
+*.pth
+*.pt
+*.ckpt
+
+# Python and notebook cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Generated outputs (keep folder structure)
+outputs/logs/*
+outputs/experiments/*
+outputs/figures/*
+!outputs/**/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
